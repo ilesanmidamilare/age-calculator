@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,700;1,400;1,800&display=swap');
+
+html { 
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    color-scheme: dark light;
+}
+
+img, picture, svg, video {
+    display: block;
+    max-width: 100%;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+  margin: 0;
+}
+
+#root, #__next {
+  isolation: isolate;
+}
+
+:root {
+    --purple: hsl(259, 100%, 65%);
+    --light-red: hsl(0, 100%, 67%);
+    --white: hsl(0, 0%, 100%);
+    --off-white: hsl(0, 0%, 94%);
+    --light-grey: hsl(0, 0%, 86%);
+    --smokey-grey: hsl(0, 1%, 44%);
+    --ff-black: hsl(0, 0%, 8%);
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    background-color: var(--off-white);
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+
+form {
+    position: relative;
+}
+
+.age-calculator-wrapper {
+    background-color: var(--white);
+    width: 330px;
+    border-radius: 20px 20px 110px;
+    padding: 45px 30px;
+}
+
+.age-calculator-forms {
+    display: flex;
+    gap: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid var(--light-grey);
+    font-weight: 800;
+    outline: none;
+}
+
+
+.divider-line {
+    border-bottom: 2px solid var(--light-grey);
+    margin-block: 50px;
+}
+
+.btn {
+    background-color: var(--purple);
+    padding: 10px;
+    color: var(--white);
+    border-radius: 50%;
+    border: none;
+    height: 50px;
+    width: 50px;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.btn:hover {
+    cursor: pointer;
+    box-shadow: 0 0 15px var(--purple);
+}
+ 
+.day input::placeholder, .month input::placeholder, .year input::placeholder {
+    text-transform: uppercase;
+    color: var(--smokey-grey);
+}
+
+
+.invalid {
+    border: 2px solid var(--light-red);
+}
+
+.valid {
+    border: 2px solid var(--purple); 
+}
+
+
+.day label, .month label, .year label {
+    text-transform: uppercase;
+    font-weight: 800;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--smokey-grey);
+}
+
+.day p, .month p, .year p {
+    font-size: 7px;
+    font-weight: 400;
+    color: var(--light-red);
+    margin-top: 5px;
+    line-height: 9px;
+}
+
+
+.output {
+    line-height: 55px;
+    font-weight: 800;
+    font-style: italic;
+    font-size: 22px;
+}
+
+.output span {
+    color: var(--purple);
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/e60d3457ef.js" crossorigin="anonymous"></script>
+  <script defer src="script.js"></script>
+  
+  <title>Frontend Mentor | Age calculator app</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  
+</head>
+<body>
+  <div class="age-calculator-wrapper">
+    <form>
+      <div class="age-calculator-forms">
+        <div class="day">
+          <label>day</label>
+          <input type="text" name="day" placeholder="dd">
+          <p></p>
+        </div>
+
+        <div class="month">
+          <label>month</label>
+          <input type="text" name="month" placeholder="mm">
+          <p></p>
+        </div>
+
+        <div class="year">
+          <label>year</label>
+          <input type="text" name="year" placeholder="yyyy">
+          <p></p>
+        </div>
+      </div>
+
+      <div class="divider-line"></div>
+
+      <button class="btn">
+        <img src="./assets/images/icon-arrow.svg" alt="">
+      </button>
+    </form>
+
+    <div class="output">
+      <h1><span class="birthDays">--</span> years</h1>
+      <h1><span class="birthMonths">--</span> months</h1>
+      <h1><span class="birthYears">--</span> days</h1>
+    </div>
+  </div>
+</body>
+</html>
